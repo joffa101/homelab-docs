@@ -1,0 +1,24 @@
+site_name: Homelab Docs
+theme:
+  name: material
+  palette:
+    primary: blue
+    accent: light blue
+
+nav:
+  - Home: index.md
+  - Infrastructure:
+      - Hardware: ../00-infrastructure/hardware.md
+      - Network Diagram: ../00-infrastructure/network-topology.png
+  - Services:
+      - Proxmox: ../01-services/proxmox.md
+      - Frigate: ../01-services/frigate.md
+      - Home Assistant: ../01-services/home-assistant.md
+      - LangGraph: ../01-services/langgraph.md
+  - Automations:
+      - Lighting: ../02-automations/lighting.md
+      - Security: ../02-automations/security.md
+      - Sprinkler: ../02-automations/sprinkler.md
+  - Networking:
+      - AdGuard: ../03-dns-networking/adguard.md
+      - Router: ../03-dns-networking/router-config.md
